@@ -1,0 +1,97 @@
+
+Bullet Point 1
+
+Declare integer variable largest input number
+Declare integer variable current number
+Set largest input number to zero
+Set current number to zero
+Ask user to enter a positive number five times and then enter zero
+Store the input number into current number
+while current number is greater than one
+	if current number is greater than zero and current number is greater than largest input number
+		largest input number equal to current number
+Output largest input number
+
+Bullet Point 2
+
+Set first_name varialbe to empty string
+Set World variable to "Hello, World"
+Ask user to enter their first name
+Print first_name plus World
+
+Bullet Point 3 (Place pseudocode in function to return double)
+
+Declare integer variable as integer
+Declare counter variable as integer
+Declare total variable as integer
+Declare average as double
+Set integer variable to zero
+Set Counter variable to zero
+Set average to zero
+for each number in integer list
+	set integer variable to iteration integer in list
+	set total variable to total variable plus integer variable
+	Add one to counter variable
+Set total variable to total variable divided by counter
+return average
+
+Bullet Point Number 4
+
+Declare grocery list as alphanumeric
+Declare bought as boolean
+Declare grocery list table as string
+
+Set grocery list to empty string
+set bought to false
+
+for each item in grocery list
+	set grocery list variable to iteration item in grocery list
+	set bought to boolean in grocery list
+	if bought equal to false
+		store grocery list variable grocery list table
+sort grocery list table ascending
+print grocery list table
+
+Bullet Point Number 5
+
+Ask user for X and Y input
+
+Declare X variable as integer and equal to zero
+Declare Y variable as integer and equal to zero
+Declare S variable as integer and equal to zero
+Declare A variable as integer and equal to zero
+Declare P variable as integer and equal to zero
+
+Set X variable to user input
+Set Y variable to user input
+Set S variable to X plus Y
+Set A variable to S divided by two
+Set P variable to X multiplied by Y
+
+Write S plus comma plus space plus A plus comma and space plus P
+Exit program
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
